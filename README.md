@@ -16,20 +16,6 @@ It allows producers, distributors, and consumers to verify the authenticity and 
 • Consumer access to verified product history
 • Tamper-proof and transparent data management
 
-Project Sturcture:
-BlockchainFoodSupply
-│
-├── contracts/
-│   ├── FoodSupply.sol
-│
-├── src/
-│   ├── frontend/
-│   ├── backend/
-│
-├── migrations/
-├── package.json
-└── README.md
-
 Output:
 •	Blockchain transactions showing food tracking
 •	QR code verification for consumers
